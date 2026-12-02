@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>О проекте — Практическая работа № 6</title>
+    <title>О проекте - Практическая работа № 6</title>
     <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>

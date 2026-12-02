@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Практическая работа № 6 — Менеджер заметок</title>
+    <title>Практическая работа № 6 - Менеджер заметок</title>
     <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
@@ -15,7 +15,7 @@
     <section class="hero">
         <div class="eyebrow">PHP · JSON · SESSION · ШАБЛОНЫ</div>
         <h1>Менеджер заметок</h1>
-        <p>Записи хранятся в JSON-файле, имя пользователя — в сессии. Обработка запросов находится в точке входа, а HTML списка вынесен в отдельный шаблон.</p>
+        <p>Записи хранятся в JSON-файле, имя пользователя - в сессии. Обработка запросов находится в точке входа, а HTML списка вынесен в отдельный шаблон.</p>
         <div class="hero-meta"><span>Текущий пользователь: <strong><?= e($displayName) ?></strong></span><span>Состояние: <?= $isGuest ? 'гость' : 'сессия активна' ?></span></div>
     </section>
 
